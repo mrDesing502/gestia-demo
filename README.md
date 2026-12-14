@@ -2,7 +2,7 @@
 
 Demo pública de **Gestia**, una aplicación web de gestión de negocios que cubre catálogo, inventario, ventas, despacho, clientes, proveedores, compras, finanzas, promociones, dashboard, ajustes y auditoría. Funciona **solo en el navegador**: no hay servidor, cuentas ni peticiones de red, y trabaja con datos ficticios del negocio de ejemplo **«Distribuidora Andina»**.
 
-**Ver la demo:** https://joguisam-gt.github.io/gestia-demo/
+**Ver la demo:** https://mrdesing502.github.io/gestia-demo/
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -54,7 +54,7 @@ npm --version
 ## 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/joguisam-gt/gestia-demo.git
+git clone https://github.com/mrDesing502/gestia-demo.git
 ```
 
 ## 2. Entrar a la carpeta del proyecto
@@ -103,7 +103,7 @@ npm run preview
 
 ## Publicación
 
-La demo se despliega en **GitHub Pages** mediante **GitHub Actions** cada vez que se hace push a la rama `main`. El flujo de trabajo está definido en `.github/workflows/deploy.yml`, compila el proyecto con `npm run build` y publica la carpeta `dist`. El resultado queda disponible en https://joguisam-gt.github.io/gestia-demo/.
+La demo se despliega en **GitHub Pages** mediante **GitHub Actions** cada vez que se hace push a la rama `main`. El flujo de trabajo está definido en `.github/workflows/deploy.yml`, compila el proyecto con `npm run build` y publica la carpeta `dist`. El resultado queda disponible en https://mrdesing502.github.io/gestia-demo/.
 
 ---
 
